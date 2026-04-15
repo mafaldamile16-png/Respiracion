@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;900&family=Playfair+Display:ital,wght@0,900;1,900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-brand-purple: #4C1D95;
+  --color-brand-gold: #D4AF37;
+  --color-brand-black: #000000;
+  --color-brand-white: #FFFFFF;
+}
+
+:root {
+  background-color: var(--color-brand-black);
+  color: var(--color-brand-white);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-brand-black);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-brand-purple);
+  border-radius: 10px;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(to bottom, #FFD700, #D4AF37);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.purple-glow {
+  box-shadow: 0 0 30px rgba(76, 29, 149, 0.3);
+}
